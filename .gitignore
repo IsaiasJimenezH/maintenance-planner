@@ -1,0 +1,10 @@
+# CLion / IntelliJ
+.idea/
+
+# CMake build folders
+cmake-build-*/
+build/
+
+# macOS
+.DS_Store
+__MACOSX/
