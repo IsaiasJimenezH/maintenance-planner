@@ -34,4 +34,5 @@ add_executable(Proyecto01
         src/services/search/EquipmentSearcher.cpp
         src/services/sorting/EquipmentSorter.cpp
         src/app/MaintenancePlannerSystem.cpp
+        include/domain/equipment/Equipment.h
 )

@@ -6,7 +6,23 @@
 #define PROYECTO01_LABORATORYEQUIPMENT_H
 
 
-class LaboratoryEquipment {
+#include "Equipment.h"
+#include <string>
+
+class LaboratoryEquipment : public Equipment {
+private:
+    std::string calibrationDate_;
+
+public:
+    LaboratoryEquipment(const std::string& id, const std::string& name, double estado, const std::string& calibrationDate);
+
+    ~LaboratoryEquipment() override = default;
+
+    std::string getType() const override;
+    void specificCheck() override;
+    void applyMaintenanceEffect() override;
+
+    void calibrateSensor();
 };
 
 
