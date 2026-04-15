@@ -1,23 +1,37 @@
-cmake_minimum_required(VERSION 4.1)
+cmake_minimum_required(VERSION 3.28)
 project(Proyecto01)
 
-set(CMAKE_CXX_STANDARD 14)
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+include_directories(include)
 
 add_executable(Proyecto01
         main.cpp
-        src/app/Application.cpp
-        include/app/Application.h
-        include/domain/Equipment.h
-        src/domain/Microscope.cpp
-        include/domain/Microscope.h
-        src/domain/Centrifuge.cpp
-        include/domain/Centrifuge.h
-        src/domain/Incident.cpp
-        include/domain/Incident.h
-        include/log/ILogger.h
-        src/log/FileLogger.cpp
-        include/log/FileLogger.h
-        src/log/ReportGenerator.cpp
-        include/log/ReportGenerator.h
-        include/exceptions/ProjectException.h
+
+        src/app/MaintenancePlannerSystem.cpp
+
+        src/domain/equipment/ComputerEquipment.cpp
+        src/domain/equipment/LaboratoryEquipment.cpp
+
+        src/domain/incident/Incident.cpp
+        src/domain/incident/Severity.cpp
+
+        src/domain/maintenance/MaintenanceScheduler.cpp
+        src/domain/maintenance/PreventiveMaintenance.cpp
+        src/domain/maintenance/CorrectiveMaintenance.cpp
+        src/domain/maintenance/EmergencyMaintenance.cpp
+
+        src/exceptions/InvalidFile.cpp
+        src/exceptions/InvalidFormat.cpp
+        src/exceptions/InconsistentOperation.cpp
+
+        src/services/logging/FileLogger.cpp
+
+        src/services/persistence/DataLoader.cpp
+        src/services/persistence/ReportGenerator.cpp
+
+        src/services/search/EquipmentSearcher.cpp
+        src/services/sorting/EquipmentSorter.cpp
+        src/app/MaintenancePlannerSystem.cpp
 )

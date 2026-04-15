@@ -1,0 +1,13 @@
+//
+// Created by Isaías Jiménez Herrera on 15/4/26.
+//
+
+#ifndef PROYECTO01_ARCHIVOINVALIDOEXCEPTION_H
+#define PROYECTO01_ARCHIVOINVALIDOEXCEPTION_H
+
+
+class InvalidFile {
+};
+
+
+#endif //PROYECTO01_ARCHIVOINVALIDOEXCEPTION_H

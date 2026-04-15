@@ -6,7 +6,7 @@
 #define PROYECTO01_APPLICATION_H
 
 
-class Application {
+class MaintenancePlannerSystem {
 };
 
 
