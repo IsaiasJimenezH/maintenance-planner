@@ -5,20 +5,45 @@
 #ifndef PROYECTO01_EQUIPMENT_H
 #define PROYECTO01_EQUIPMENT_H
 #include <string>
-
+#include <vector>
+#include<iostream>
+class Incident;
 class Equipment {
 protected:
     std::string id_;
     std::string name_;
     double estado_;
+    double criticidad;
+    int incidenciasActivas;
+    int tiempoInactivo;
+
+    std::vector<Incident*>incidencias;
 
 public:
-    Equipment(const std::string& id, const std::string& name, double estado): id_(id), name_(name), estado_(estado) {}
+    Equipment(std::string  id, std::string  name, double estado, double criticidad);
     virtual ~Equipment() = default;
 
-    virtual std::string getType() const = 0;
+    [[nodiscard]] virtual std::string getType() const = 0;
     virtual void specificCheck() = 0;
-    virtual void applyMaintenanceEffect() = 0;
+    virtual void degradar()=0;
+
+    [[nodiscard]] double calcularPrioridad() const;
+    void incrementarTiempoInactivo();
+
+    void resetTiempoInactivo();
+    void agregarIncident(Incident* incident);
+    // void resolverIncident(); resolver en carpeta de maintenance, un Equipment no se da mantenimiento solo
+
+    // --- Getters ---
+    [[nodiscard]] std::string getId() const;
+    [[nodiscard]] std::string getName() const;
+    [[nodiscard]] double getEstado() const;
+    [[nodiscard]] double getCriticidad() const;
+    [[nodiscard]] int getIncidenciasActivas() const;
+    [[nodiscard]] int getTiempoInactivo() const;
+
+    [[nodiscard]] const std::vector<Incident*>& getIncidencias() const;
+
 
 };
 

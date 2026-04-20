@@ -13,15 +13,20 @@ private:
     std::string osVersion_;
 
 public:
-    ComputerEquipment(const std::string& id, const std::string& name, double estado, const std::string& osVersion);
+    ComputerEquipment(const std::string& id, const std::string& name, double estado,double crticidad, const std::string& osVersion);
 
     ~ComputerEquipment() override = default;
 
-    std::string getType() const override;
+    [[nodiscard]] std::string getType() const override;
     void specificCheck() override;
-    void applyMaintenanceEffect() override;
 
-    void runDiagnostics();
+    void degradar() override;
+
+    std::string getOsVersion();
+
+
+
+
 };
 
 

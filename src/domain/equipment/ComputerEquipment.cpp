@@ -4,29 +4,47 @@
 
 #include "../../../include/domain/equipment/ComputerEquipment.h"
 
-ComputerEquipment::ComputerEquipment(const std::string& id, const std::string& name, double estado, const std::string& osVersion): Equipment(id, name, estado),osVersion_(osVersion) {}
+#include <iostream>
+
+ComputerEquipment::ComputerEquipment(const std::string &id, const std::string &name, double estado, double crticidad,
+                                     const std::string &osVersion): Equipment(id, name, estado, crticidad), osVersion_(osVersion) {
+
+}
 
 std::string ComputerEquipment::getType() const {
-    return "ComputerEquipment";
+    return "Computer Equipment";
 }
 
 void ComputerEquipment::specificCheck() {
-    runDiagnostics();
-}
 
-void ComputerEquipment::applyMaintenanceEffect() {
-    estado_ += 10.0;
-    if (estado_ > 100.0) {
-        estado_ = 100.0;
+if (estado_ < 20.0)
+     std::cout<<"CRITICO: sistema inestable, riesgo de fallo total"<<std::endl;
+if (estado_ < 50.0)
+      std::cout<<"DEGRADADO: rendimiento bajo, SO version=" + osVersion_<<std::endl;
+if (incidenciasActivas > 3)
+      std::cout<<"ALERTA: multiples incidencias activas en SO " + osVersion_<<std::endl;
+
+  std::cout<<"NORMAL: sistema operativo " + osVersion_ + " funcionando correctamente"<<std::endl;
+}
+void ComputerEquipment::degradar() {
+    double degradacion = 1.5 + (criticidad * 0.3); //tasa de degradacion base es 1,5, entre mas critico sea el eqiupment se degrada mas
+
+    if (osVersion_ == "old") {
+        degradacion += 2.0;
     }
 
+    if (incidenciasActivas > 0) {
+        degradacion += incidenciasActivas ;
+    }
+
+    estado_ -= degradacion;
+
+    if (estado_ < 0.0) {
+        estado_ = 0.0;
+    }
 }
 
-void ComputerEquipment::runDiagnostics() {
-    if (estado_ < 50.0) {
-        estado_ += 5.0;
-        if (estado_ > 100.0) {
-            estado_ = 100.0;
-        }
-    }
+
+std::string ComputerEquipment::getOsVersion() {
+    return osVersion_;
 }
