@@ -22,6 +22,7 @@ void LaboratoryEquipment::specificCheck() {
         std::cout<< "DEGRADADO: calibracion vencida desde " + calibrationDate_<<std::endl;
     if (incidenciasActivas > 2)
         std::cout<< "ALERTA: multiples fallas de medicion detectadas"<<std::endl;
+    else
     std::cout<< "NORMAL: sensor calibrado, ultima calibracion " + calibrationDate_<<std::endl;
 }
 

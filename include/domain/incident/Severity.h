@@ -4,10 +4,16 @@
 
 #ifndef PROYECTO01_SEVERITY_H
 #define PROYECTO01_SEVERITY_H
+#include <string>
 
 
-class Severity {
+enum class Severity {
+    BAJA,
+    MEDIA,
+    ALTA,
+    CRITICA
 };
+std::string severityToString(Severity severity);
 
 
 #endif //PROYECTO01_SEVERITY_H
