@@ -3,3 +3,9 @@
 //
 
 #include "../../../include/domain/maintenance/PreventiveMaintenance.h"
+
+void PreventiveMaintenance::execute(Equipment &equipment) {
+    equipment.performMaintenance();
+}
+
+std::string PreventiveMaintenance::name() const { return "PreventiveMaintenance"; }

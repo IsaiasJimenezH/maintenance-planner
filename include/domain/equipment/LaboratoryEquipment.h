@@ -18,6 +18,7 @@ public:
 
     ~LaboratoryEquipment() override = default;
 
+    void performMaintenance() override;
     [[nodiscard]] std::string getType() const override;
     void specificCheck() override;
     void deteriorate() override;

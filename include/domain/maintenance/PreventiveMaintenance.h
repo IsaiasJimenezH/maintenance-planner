@@ -4,9 +4,14 @@
 
 #ifndef PROYECTO01_PREVENTIVEMAINTENANCE_H
 #define PROYECTO01_PREVENTIVEMAINTENANCE_H
+#include "MaintenanceStrategy.h"
 
+class PreventiveMaintenance : public MaintenanceStrategy {
+public:
+    ~PreventiveMaintenance() override = default;
 
-class PreventiveMaintenance {
+    void execute(Equipment& equipment) override;
+    std::string name() const override;
 };
 
 

@@ -4,9 +4,14 @@
 
 #ifndef PROYECTO01_EMERGENCYMAINTENANCE_H
 #define PROYECTO01_EMERGENCYMAINTENANCE_H
+#include "MaintenanceStrategy.h"
 
+class EmergencyMaintenance : public MaintenanceStrategy {
+    public:
+    ~EmergencyMaintenance() override = default;
 
-class EmergencyMaintenance {
+    void execute(Equipment& equipment) override;
+    std::string name() const override;
 };
 
 

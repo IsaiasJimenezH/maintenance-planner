@@ -6,7 +6,7 @@
 #define PROYECTO01_EQUIPMENT_H
 #include <string>
 #include <vector>
-#include<iostream>
+
 class Incident;
 class Equipment {
 protected:
@@ -26,6 +26,7 @@ public:
     [[nodiscard]] virtual std::string getType() const = 0;
     virtual void specificCheck() = 0;
     virtual void deteriorate()=0;
+    virtual void performMaintenance() = 0;
 
     [[nodiscard]] double calculatePriority() const;
     void increaseInactiveTime();

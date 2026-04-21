@@ -5,8 +5,14 @@
 #ifndef PROYECTO01_CORRECTIVEMAINTENANCE_H
 #define PROYECTO01_CORRECTIVEMAINTENANCE_H
 
+#include "MaintenanceStrategy.h"
 
-class CorrectiveMaintenance {
+class CorrectiveMaintenance : public MaintenanceStrategy {
+public:
+    ~CorrectiveMaintenance() override = default;
+
+    void execute(Equipment& equipment) override;
+    std::string name() const override;
 };
 
 

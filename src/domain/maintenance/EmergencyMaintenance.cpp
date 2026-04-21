@@ -3,3 +3,11 @@
 //
 
 #include "../../../include/domain/maintenance/EmergencyMaintenance.h"
+
+void EmergencyMaintenance::execute(Equipment &equipment) {
+    equipment.performMaintenance();
+    equipment.performMaintenance();
+    equipment.specificCheck();
+}
+
+std::string EmergencyMaintenance::name() const { return "EmergencyMaintenance"; }

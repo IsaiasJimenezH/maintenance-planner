@@ -11,6 +11,15 @@ ComputerEquipment::ComputerEquipment(const std::string &id, const std::string &n
 
 }
 
+void ComputerEquipment::performMaintenance() {
+    condition += 10.0;
+    if (condition > 100.0) {
+        condition = 100.0;
+    }
+
+    resetInactiveTime();
+}
+
 std::string ComputerEquipment::getType() const {
     return "Computer Equipment";
 }

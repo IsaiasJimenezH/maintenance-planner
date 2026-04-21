@@ -36,4 +36,5 @@ add_executable(Proyecto01
         src/app/MaintenancePlannerSystem.cpp
         include/domain/equipment/Equipment.h
         src/domain/equipment/Equipment.cpp
+        include/domain/maintenance/MaintenanceStrategy.h
 )

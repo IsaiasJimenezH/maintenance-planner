@@ -3,12 +3,21 @@
 //
 
 #include <utility>
+#include <iostream>
 
 #include "../../../include/domain/equipment/LaboratoryEquipment.h"
 
 
 LaboratoryEquipment::LaboratoryEquipment(const std::string &id, const std::string &name, const double condition,
     double criticality, std::string calibrationDate): Equipment(id,name,condition,criticality),calibrationDate_(std::move(calibrationDate)) {
+}
+
+void LaboratoryEquipment::performMaintenance() {
+    condition += 15.0;
+    if (condition > 100.0) {
+        condition = 100.0;
+    }
+    resetInactiveTime();
 }
 
 std::string LaboratoryEquipment::getType() const {

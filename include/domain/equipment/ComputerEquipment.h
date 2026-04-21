@@ -17,6 +17,7 @@ public:
 
     ~ComputerEquipment() override = default;
 
+    void performMaintenance() override;
     [[nodiscard]] std::string getType() const override;
     void specificCheck() override;
 
