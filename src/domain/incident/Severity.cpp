@@ -6,9 +6,10 @@
 
 std::string severityToString(Severity s) {
     switch (s) {
-        case Severity::BAJA:    return "BAJA";
-        case Severity::MEDIA:   return "MEDIA";
-        case Severity::ALTA:    return "ALTA";
-        case Severity::CRITICA: return "CRITICA";
+        case Severity::LOW:    return "LOW";
+        case Severity::MEDIUM:   return "MEDIUM";
+        case Severity::HIGH:    return "HIGH";
+        case Severity::CRITICAL: return "CRITICAL";
     }
+
 }

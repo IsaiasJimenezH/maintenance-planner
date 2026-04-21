@@ -5,8 +5,10 @@
 #ifndef PROYECTO01_OPERACIONINCONSISTENTEEXCEPTION_H
 #define PROYECTO01_OPERACIONINCONSISTENTEEXCEPTION_H
 
-
-class InconsistentOperation {
+#include<stdexcept>
+class InconsistentOperation :public std::runtime_error {
+    public:
+    explicit InconsistentOperation(const std::string& msg): std::runtime_error("Inconsistent operation: " + msg){}
 };
 
 

@@ -12,37 +12,37 @@ class Equipment {
 protected:
     std::string id_;
     std::string name_;
-    double estado_;
-    double criticidad;
-    int incidenciasActivas;
-    int tiempoInactivo;
+    double condition;
+    double criticality;
+    int activeIncidents;
+    int inactiveTime;
 
-    std::vector<Incident*>incidencias;
+    std::vector<Incident*>incidents;
 
 public:
-    Equipment(std::string  id, std::string  name, double estado, double criticidad);
+    Equipment(std::string  id, std::string  name, double condition, double criticality);
     virtual ~Equipment() = default;
 
     [[nodiscard]] virtual std::string getType() const = 0;
     virtual void specificCheck() = 0;
-    virtual void degradar()=0;
+    virtual void deteriorate()=0;
 
-    [[nodiscard]] double calcularPrioridad() const;
-    void incrementarTiempoInactivo();
+    [[nodiscard]] double calculatePriority() const;
+    void increaseInactiveTime();
 
-    void resetTiempoInactivo();
-    void agregarIncident(Incident* incident);
+    void resetInactiveTime();
+    void addIncident(Incident* incident);
     // void resolverIncident(); resolver en carpeta de maintenance, un Equipment no se da mantenimiento solo
 
     // --- Getters ---
     [[nodiscard]] std::string getId() const;
     [[nodiscard]] std::string getName() const;
-    [[nodiscard]] double getEstado() const;
-    [[nodiscard]] double getCriticidad() const;
-    [[nodiscard]] int getIncidenciasActivas() const;
-    [[nodiscard]] int getTiempoInactivo() const;
+    [[nodiscard]] double getCondition() const;
+    [[nodiscard]] double getCriticality() const;
+    [[nodiscard]] int getActiveIncidents() const;
+    [[nodiscard]] int getInactiveTime() const;
 
-    [[nodiscard]] const std::vector<Incident*>& getIncidencias() const;
+    [[nodiscard]] const std::vector<Incident*>& getIncidents() const;
 
 
 };

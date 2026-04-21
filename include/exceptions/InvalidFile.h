@@ -5,8 +5,10 @@
 #ifndef PROYECTO01_ARCHIVOINVALIDOEXCEPTION_H
 #define PROYECTO01_ARCHIVOINVALIDOEXCEPTION_H
 
-
-class InvalidFile {
+#include<stdexcept>
+class InvalidFile: public std::runtime_error {
+    public:
+    explicit InvalidFile(const std::string& file): std::runtime_error("Invalid file: " + file){}
 };
 
 

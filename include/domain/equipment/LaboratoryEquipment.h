@@ -14,13 +14,13 @@ private:
     std::string calibrationDate_;
 
 public:
-    LaboratoryEquipment(const std::string& id, const std::string& name, double estado,double criticidad, std::string  calibrationDate);
+    LaboratoryEquipment(const std::string& id, const std::string& name, double condition,double criticality, std::string  calibrationDate);
 
     ~LaboratoryEquipment() override = default;
 
     [[nodiscard]] std::string getType() const override;
     void specificCheck() override;
-    void degradar() override;
+    void deteriorate() override;
 
 [[nodiscard]] std::string getCalibrationDate() const;
     void calibrateSensor();

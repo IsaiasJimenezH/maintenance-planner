@@ -12,21 +12,21 @@ using namespace std;
 class Incident {
 private:
     std::string id;;
-    std::string descripcion;
+    std::string description;
     Severity severity;
-    int diaAparicion;
-    bool activa;
+    int appearanceDay;
+    bool active;
     public:
-    Incident(std::string id, std::string descripcion, Severity severity, int diaAparicion);
+    Incident(std::string id, std::string description, Severity severity, int appearanceDay);
     [[nodiscard]] std::string getId() const;
-    [[nodiscard]] std::string getDescripcion() const;
-    [[nodiscard]] Severity getSeveridad() const;
-    [[nodiscard]] int getDiaAparicion() const;
-    [[nodiscard]] bool isActiva() const;
+    [[nodiscard]] std::string getDescription() const;
+    [[nodiscard]] Severity getSeverity() const;
+    [[nodiscard]] int getAppearanceDay() const;
+    [[nodiscard]] bool isActive() const;
 
     [[nodiscard]] string toStringIncident() const;
 
-    void setActiva(bool isActiva);
+    void setActive(bool isActive);
 
 
 };

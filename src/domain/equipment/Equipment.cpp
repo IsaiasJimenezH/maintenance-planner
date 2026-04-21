@@ -6,23 +6,23 @@
 
 #include "domain/equipment/Equipment.h"
 
-Equipment::Equipment(std::string id, std::string name, const double estado, double criticidad):id_(std::move(id)), name_(std::move(name)), estado_(estado),
-criticidad(criticidad),incidenciasActivas(0),tiempoInactivo(0)
+Equipment::Equipment(std::string id, std::string name, const double condition, double criticality):id_(std::move(id)), name_(std::move(name)), condition(condition),
+criticality(criticality),activeIncidents(0),inactiveTime(0)
  {}
 
-double Equipment::calcularPrioridad() const {
- return ( criticidad * 0.5) +
-( incidenciasActivas * 0.3) +
-( tiempoInactivo * 0.2);
+double Equipment::calculatePriority() const {
+ return ( criticality * 0.5) +
+( activeIncidents * 0.3) +
+( inactiveTime * 0.2);
 }
 
-void Equipment::incrementarTiempoInactivo() {
- tiempoInactivo++;
+void Equipment::increaseInactiveTime() {
+ inactiveTime++;
 }
 
-void Equipment::agregarIncident(Incident *incident) {
+void Equipment::addIncident(Incident *incident) {
  if (incident!=nullptr) {
-  incidencias.push_back(incident);
+  incidents.push_back(incident);
  }
 }
 
@@ -34,23 +34,24 @@ std::string Equipment::getName() const {
  return name_;
 }
 
-double Equipment::getEstado() const {
- return estado_;
+double Equipment::getCondition() const {
+ return condition;
 }
 
-double Equipment::getCriticidad() const {
- return criticidad;
+double Equipment::getCriticality() const {
+ return criticality
+ ;
 }
 
-int Equipment::getIncidenciasActivas() const {
- return incidenciasActivas;
+int Equipment::getActiveIncidents() const {
+ return activeIncidents;
 }
 
-int Equipment::getTiempoInactivo() const {
- return tiempoInactivo;
+int Equipment::getInactiveTime() const {
+ return inactiveTime;
 }
 
 
-const std::vector<Incident *> & Equipment::getIncidencias() const {
- return incidencias;
+const std::vector<Incident *> & Equipment::getIncidents() const {
+ return incidents;
 }

@@ -8,10 +8,10 @@
 
 
 enum class Severity {
-    BAJA,
-    MEDIA,
-    ALTA,
-    CRITICA
+    LOW,
+      MEDIUM,
+      HIGH,
+      CRITICAL
 };
 std::string severityToString(Severity severity);
 
