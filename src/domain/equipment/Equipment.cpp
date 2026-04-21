@@ -20,9 +20,14 @@ void Equipment::increaseInactiveTime() {
  inactiveTime++;
 }
 
+void Equipment::resetInactiveTime() {
+ inactiveTime = 0;
+}
+
 void Equipment::addIncident(Incident *incident) {
  if (incident!=nullptr) {
   incidents.push_back(incident);
+  activeIncidents++;
  }
 }
 

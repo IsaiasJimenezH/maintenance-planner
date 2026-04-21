@@ -11,5 +11,6 @@ std::string severityToString(Severity s) {
         case Severity::HIGH:    return "HIGH";
         case Severity::CRITICAL: return "CRITICAL";
     }
+    return "UNKNOWN";
 
 }

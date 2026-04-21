@@ -49,6 +49,6 @@ void ComputerEquipment::deteriorate() {
 }
 
 
-std::string ComputerEquipment::getOsVersion() {
+std::string ComputerEquipment::getOsVersion() const {
     return osVersion_;
 }
