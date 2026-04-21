@@ -4,29 +4,51 @@
 
 #include "../../../include/domain/equipment/ComputerEquipment.h"
 
-ComputerEquipment::ComputerEquipment(const std::string& id, const std::string& name, double estado, const std::string& osVersion): Equipment(id, name, estado),osVersion_(osVersion) {}
+#include <iostream>
+
+ComputerEquipment::ComputerEquipment(const std::string &id, const std::string &name, double condition, double criticality,
+                                     const std::string &osVersion): Equipment(id, name, condition, criticality), osVersion_(osVersion) {
+
+}
 
 std::string ComputerEquipment::getType() const {
-    return "ComputerEquipment";
+    return "Computer Equipment";
 }
 
 void ComputerEquipment::specificCheck() {
-    runDiagnostics();
-}
 
-void ComputerEquipment::applyMaintenanceEffect() {
-    estado_ += 10.0;
-    if (estado_ > 100.0) {
-        estado_ = 100.0;
+    if (condition < 20.0) {
+        std::cout << "CRITICAL: system unstable, risk of total failure" << std::endl;
+    }
+    else if (condition < 50.0) {
+        std::cout << "DEGRADED: low performance, OS version = " << osVersion_ << std::endl;
+    }
+    else if (activeIncidents > 3) {
+        std::cout << "ALERT: multiple active incidents in OS " << osVersion_ << std::endl;
+    }
+    else {
+        std::cout << "NORMAL: operating system " << osVersion_ << " running correctly" << std::endl;
+    }
+}
+void ComputerEquipment::deteriorate() {
+    double degradacion = 1.5 + (criticality * 0.3); //tasa de degradacion base es 1,5, entre mas critico sea el eqiupment se degrada mas
+
+    if (osVersion_ == "old") {
+        degradacion += 2.0;
     }
 
+    if (activeIncidents > 0) {
+        degradacion += activeIncidents ;
+    }
+
+    condition -= degradacion;
+
+    if (condition < 0.0) {
+        condition = 0.0;
+    }
 }
 
-void ComputerEquipment::runDiagnostics() {
-    if (estado_ < 50.0) {
-        estado_ += 5.0;
-        if (estado_ > 100.0) {
-            estado_ = 100.0;
-        }
-    }
+
+std::string ComputerEquipment::getOsVersion() {
+    return osVersion_;
 }

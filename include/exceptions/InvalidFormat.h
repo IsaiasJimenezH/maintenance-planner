@@ -5,8 +5,10 @@
 #ifndef PROYECTO01_FORMATOINVALIDOEXCEPTION_H
 #define PROYECTO01_FORMATOINVALIDOEXCEPTION_H
 
-
-class InvalidFormat {
+#include<stdexcept>
+class InvalidFormat: public std::runtime_error {
+    public:
+    explicit InvalidFormat(const std::string& msg): std::runtime_error("Invalid format: " + msg){}
 };
 
 
