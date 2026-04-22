@@ -21,7 +21,7 @@ void LaboratoryEquipment::performMaintenance() {
 }
 
 std::string LaboratoryEquipment::getType() const {
-    return "LaboratoryEquipment";
+    return "Laboratory Equipment";
 }
 
 void LaboratoryEquipment::specificCheck() {

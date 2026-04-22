@@ -4,6 +4,7 @@
 
 #include "../../../include/services/search/EquipmentSearcher.h"
 
+// equipments must be sorted by id in ascending order.
 Equipment* EquipmentSearcher::binarySearchById(const std::vector<Equipment*>& equipments, const std::string& id) const {
 
     int left = 0;

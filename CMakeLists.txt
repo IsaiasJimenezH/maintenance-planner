@@ -9,7 +9,6 @@ include_directories(include)
 add_executable(Proyecto01
         main.cpp
 
-        src/app/MaintenancePlannerSystem.cpp
 
         src/domain/equipment/ComputerEquipment.cpp
         src/domain/equipment/LaboratoryEquipment.cpp

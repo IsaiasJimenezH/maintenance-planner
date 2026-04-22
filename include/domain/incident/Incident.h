@@ -6,9 +6,8 @@
 #define PROYECTO01_INCIDENT_H
 
 #include <string>
-#include<sstream>
-using namespace std;
 #include"domain/incident/Severity.h"
+
 class Incident {
 private:
     std::string id;;
@@ -24,7 +23,7 @@ private:
     [[nodiscard]] int getAppearanceDay() const;
     [[nodiscard]] bool isActive() const;
 
-    [[nodiscard]] string toStringIncident() const;
+    [[nodiscard]] std::string toStringIncident() const;
 
     void setActive(bool isActive);
 
