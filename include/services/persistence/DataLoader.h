@@ -20,5 +20,5 @@ class DataLoader {
 
 };
 
-
+//metodo en equipment agregar incidencia
 #endif //PROYECTO01_DATALOADER_H

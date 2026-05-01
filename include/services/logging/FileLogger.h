@@ -12,13 +12,15 @@
 class FileLogger : public ILogger {
 private:
     ofstream logFile;
+    std::string filename;
 public:
+    explicit FileLogger(const string& filename);
 
-    FileLogger(const string& filename);
 
-    virtual ~FileLogger() = default;
    
     void log(const string& message) override; 
+    void show() override;
+    std::string getFileName();
 
 };
 

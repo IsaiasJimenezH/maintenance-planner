@@ -7,7 +7,7 @@
 void DataLoader ::load(const std::string& filename, std::vector<Equipment*>& equipmentList){
     std::ifstream file(filename);
     if (!file.is_open()) {
-        throw InvalidFile("Error crítico: Archivo de entrada no encontrado o inválido.");
+        throw InvalidFile(filename+ "Couldnt be opened.");
     }
 
     std::string line;
@@ -15,7 +15,7 @@ void DataLoader ::load(const std::string& filename, std::vector<Equipment*>& equ
         // Aquí iría la lógica de parseo separando por ';' 
         // y creando objetos Equipment o Incidents.
         // Ejemplo: si detecta "EQ-", instancia un equipo y lo hace push_back.
+
     }
     file.close();
-}
 }
