@@ -4,6 +4,8 @@
 
 #include "../../../include/services/persistence/ReportGenerator.h"
 
+#include "domain/equipment/Equipment.h"
+
 ReportGenerator:: ReportGenerator(const std::string& filename) : reportFileName(filename) {}
 
 void ReportGenerator:: generateDailyReport(int day, const std::vector<Equipment*>& attended, int backlog, const std::string& riskLevel) {
@@ -12,6 +14,7 @@ void ReportGenerator:: generateDailyReport(int day, const std::vector<Equipment*
         file << "--- Dia " << day << " ---\n";
         file << "Equipos atendidos hoy:\n";
         for (auto* eq : attended) {//???
+            file<<"ID: "<<eq->getId()<<"\n";
 
         }
         file << "Backlog pendiente: " << backlog << "\n";

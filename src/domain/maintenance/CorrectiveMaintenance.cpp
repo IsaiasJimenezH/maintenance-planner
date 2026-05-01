@@ -11,6 +11,7 @@
 void CorrectiveMaintenance::execute(Equipment& equipment) {//PREGUNTAR
     equipment.performMaintenance();
     equipment.specificCheck();
+    equipment.performMaintenance();
 
     // Safe downcasting with dynamic_cast
     if (auto* lab = dynamic_cast<LaboratoryEquipment*>(&equipment)) {

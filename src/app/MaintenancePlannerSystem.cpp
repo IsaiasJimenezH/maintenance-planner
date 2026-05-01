@@ -39,6 +39,17 @@ for (int dia=1; dia<=30; dia++) {
     MaintenanceScheduler ms;
     for (Equipment* eq : attended) {
         auto strategy= ms.chooseStrategy(*eq);
+        logger->log("Manteinance: " + eq->getId() +
+            "| estrategia: " + strategy->name() +
+            "| prioridad: " + std::to_string(eq->calculatePriority())
+
+        );
+
+        // for (Equipment* eq : equipmentList) {
+        //     if (eq->getInactiveTime() > 0) {
+        //         eq->increaseInactiveTime();
+        //     }
+        // }
 
         //implementacion del logger de eventos
         strategy->execute(*eq);
@@ -47,24 +58,29 @@ for (int dia=1; dia<=30; dia++) {
 
 //hayq ue loggear esto
     int backlog= equipmentList.size() -attended.size(); // el backlog es la cantidad de equipments que quedan sin mantenimiento
+    std::string riskLevel = calculateSimulationRisk();
     //llamar logger.....
+cout<<"DAYLY"<<endl;
+    reportGen->generateDailyReport(dia, attended, backlog, riskLevel);
 
-
+    logger->log("Backlog: " + std::to_string(backlog) +
+                " | Riesgo global: " + riskLevel);
 
 
 }
-
+    logger->log("Simulacion completada.");
 }
 
 string MaintenancePlannerSystem::calculateSimulationRisk() {
     double total=0;
     for (const Equipment* eq : equipmentList) {
-        total+= eq->calculatePriority();
+        total+= eq->getCondition();
     }
-    double averagePriority = total/equipmentList.size();
-    if (averagePriority >= 8.0) return "CRITIC";
-    if (averagePriority >= 5.0) return "HIGH";
-    if (averagePriority >= 3.0) return "MEDIUM";
+    double averageCondition = total/equipmentList.size();
+    if (averageCondition <= 3.0) return "CRITIC";
+    if (averageCondition <= 5.0) return "HIGH";
+    if (averageCondition <= 8.0) return "MEDIUM";
     return "LOW";
+
 
 }
