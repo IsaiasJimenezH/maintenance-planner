@@ -9,7 +9,7 @@
 #include <string>
 #include <fstream>
 #include "../../exceptions/InvalidFile.h"
-using namespace std; 
+
 
 
 class Equipment; 

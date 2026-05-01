@@ -49,8 +49,8 @@ int main() {
     Incident inc4("INC-004", "Measurement instability", Severity::HIGH, 2);
 
     EquipmentSorter sorter;
-    FileLogger* logger = new FileLogger("simulation_log.txt");
-    ReportGenerator* reportGen = new ReportGenerator("simulation_report.txt");
+    auto* logger = new FileLogger("simulation_log.txt");
+    auto* reportGen = new ReportGenerator("simulation_report.txt");
 
     // 2. Crear el sistema
     MaintenancePlannerSystem system(&sorter, logger, reportGen);

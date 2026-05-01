@@ -6,7 +6,6 @@
 #define PROYECTO01_ILOGGER_H
 #pragma once
 #include <string>
-using namespace std;
 #include <iostream>
 
 

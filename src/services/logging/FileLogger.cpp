@@ -4,6 +4,7 @@
 
 #include "../../../include/services/logging/FileLogger.h"
 #include "exceptions/InvalidFile.h"
+using namespace std;
 FileLogger::FileLogger(const string& filename) {
    this->filename  = filename;
     logFile.open(filename, std::ios::app);
