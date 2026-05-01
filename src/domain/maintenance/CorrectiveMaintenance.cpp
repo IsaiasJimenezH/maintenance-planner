@@ -8,7 +8,7 @@
 
 
 
-void CorrectiveMaintenance::execute(Equipment& equipment) {
+void CorrectiveMaintenance::execute(Equipment& equipment) {//PREGUNTAR
     equipment.performMaintenance();
     equipment.specificCheck();
 

@@ -11,11 +11,12 @@ void ReportGenerator:: generateDailyReport(int day, const std::vector<Equipment*
     if (file.is_open()) {
         file << "--- Dia " << day << " ---\n";
         file << "Equipos atendidos hoy:\n";
-        for (auto* eq : attended) {
+        for (auto* eq : attended) {//???
 
         }
         file << "Backlog pendiente: " << backlog << "\n";
         file << "Riesgo global: " << riskLevel << "\n\n";
-        file.close();
+
     }
+    file.close();
 }
