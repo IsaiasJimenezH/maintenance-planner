@@ -4,9 +4,22 @@
 
 #ifndef PROYECTO01_FILELOGGER_H
 #define PROYECTO01_FILELOGGER_H
+#pragma once
+#include "ILogger.h"
+#include <fstream>
+#include <stdexcept>
 
+class FileLogger : public ILogger {
+private:
 
-class FileLogger {
+    ofstream logFile;
+public:
+
+    FileLogger(const string& filename);
+
+    ~FileLogger();
+
+    void log(const string& message) override; 
 };
 
 
