@@ -11,6 +11,11 @@
 #include "services/sorting/EquipmentSorter.h"
 #include "services/search/EquipmentSearcher.h"
 
+#include "services/persistence/DataLoader.h"
+#include "services/persistence/ReportGenerator.h"
+#include "services/logging/FileLogger.h"
+#include "../include/app/MaintenancePlannerSystem.h"
+
 int main() {
     // --- Crear equipos ---
     ComputerEquipment pc1("EQ-001", "PC Laboratorio A", 80.0, 7.0, "Ubuntu 22.04");
@@ -126,6 +131,46 @@ int main() {
                   << " | ";
         equipment->specificCheck();
     }
+    
+    // --- Creación de Archivo ---
+    FileLogger* logger = new FileLogger("simulation_log.txt");
+    ReportGenerator* reportGen = new ReportGenerator("final_report.txt");
+
+    try {
+        std::cout << "\n=== SISTEMA DE PLANIFICACION DE MANTENIMIENTO ===\n";
+
+        // 1. Crear el inventario vacío
+        std::vector<Equipment*> inventory;
+
+        // 2. CARGA DE DATOS (Usando el método estático correctamente)
+        DataLoader::load("data/equipos.txt", inventory);
+        DataLoader::load("data/incidencias.txt", inventory);
+
+        std::cout << "Datos cargados exitosamente. Equipos en inventario: " << inventory.size() << "\n";
+
+        // 3. INICIALIZACION DEL ORQUESTADOR
+        // IMPORTANTE: Asegúrate de que tu constructor en MaintenancePlannerSystem.h 
+        // reciba estos parámetros en este orden. Si pide un puntero a sorter, usa &sorter.
+        MaintenancePlannerSystem system(&sorter, logger, reportGen);
+
+        // 4. SIMULACION
+        system.runSimulation();
+
+        std::cout << "\nSimulacion completada. Revise los archivos .txt para ver la evidencia.\n";
+
+    }
+    catch (const InvalidFile& e) {
+        std::cerr << "ERROR CRITICO DE CARGA: " << e.what() << std::endl;
+        return 1;
+    }
+    catch (const std::exception& e) {
+        std::cerr << "Error inesperado: " << e.what() << std::endl;
+        return 1;
+    }
+
+    // Limpieza de memoria
+    delete logger;
+    delete reportGen;
 
     return 0;
 }

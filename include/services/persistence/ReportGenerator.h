@@ -4,10 +4,23 @@
 
 #ifndef PROYECTO01_REPORTGENERATOR_H
 #define PROYECTO01_REPORTGENERATOR_H
+#pragma once
+#include <vector>
+#include <fstream>
+#include <string>
 
 
+class Equipment; 
 class ReportGenerator {
+private:
+	std::string reportFileName; 
+public: 
+
+    ReportGenerator(const std::string& filename);
+
+    void generateDailyReport(int day, const std::vector<Equipment*>& attended, int backlog, const std::string& riskLevel);
 };
+
 
 
 #endif //PROYECTO01_REPORTGENERATOR_H
