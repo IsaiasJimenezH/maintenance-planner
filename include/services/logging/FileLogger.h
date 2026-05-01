@@ -11,15 +11,15 @@
 
 class FileLogger : public ILogger {
 private:
-
     ofstream logFile;
 public:
 
     FileLogger(const string& filename);
 
-    ~FileLogger();
-
+    virtual ~FileLogger() = default;
+   
     void log(const string& message) override; 
+
 };
 
 
