@@ -3,20 +3,40 @@
 //
 
 #include "../../../include/services/logging/FileLogger.h"
-
+#include "exceptions/InvalidFile.h"
 FileLogger::FileLogger(const string& filename) {
+   this->filename  = filename;
     logFile.open(filename, std::ios::app);
     if (!logFile.is_open()) {
-        throw runtime_error("NO SE PUDO ABRIR EL ARCHIVO. error");
+        throw InvalidFile("File could not be opened.");
     }
 }
 
-FileLogger::~FileLogger() {
-    if (logFile.is_open()) logFile.close();
-}
+
 
 void FileLogger:: log(const string& message) {
     if (logFile.is_open()) {
         logFile << message << "\n";
+    }else {
+        throw InvalidFile("File could not be opened for writing.");
     }
+
+}
+
+void FileLogger::show() {
+    std::ifstream in(filename);
+if (!in.is_open()) {
+    throw InvalidFile("File could not be opened for reading.");
+}else {
+    std::string line;
+    while (std::getline(in, line)) {
+        std::cout << line << std::endl;
+
+    }
+}
+
+}
+
+std::string FileLogger::getFileName() {
+    return filename;
 }

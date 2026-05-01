@@ -3,7 +3,7 @@
 //
 
 #include <utility>
-
+#include<sstream>
 #include "../../../include/domain/incident/Incident.h"
 
 Incident::Incident(std::string id, std::string description, const Severity severity, const int appearanceDay) : id(std::move(id)),description(std::move(description)),severity(severity),
@@ -32,8 +32,8 @@ bool Incident::isActive() const {
     return active;
 }
 
-string Incident::toStringIncident() const {
-    stringstream s;
+std::string Incident::toStringIncident() const {
+    std::stringstream s;
     s << "Incident: " << id << std::endl;
     s << "Description: " << description << std::endl;
     s << "Severity: " << severityToString(severity) << std::endl;

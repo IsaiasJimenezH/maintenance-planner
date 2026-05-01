@@ -18,4 +18,3 @@ void DataLoader ::load(const std::string& filename, std::vector<Equipment*>& equ
     }
     file.close();
 }
-}
