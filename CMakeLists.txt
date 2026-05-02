@@ -21,10 +21,6 @@ add_executable(Proyecto01
         src/domain/maintenance/CorrectiveMaintenance.cpp
         src/domain/maintenance/EmergencyMaintenance.cpp
 
-        src/exceptions/InvalidFile.cpp
-        src/exceptions/InvalidFormat.cpp
-        src/exceptions/InconsistentOperation.cpp
-
         src/services/logging/FileLogger.cpp
 
         src/services/persistence/DataLoader.cpp

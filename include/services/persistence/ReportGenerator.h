@@ -4,7 +4,6 @@
 
 #ifndef PROYECTO01_REPORTGENERATOR_H
 #define PROYECTO01_REPORTGENERATOR_H
-#pragma once
 #include <vector>
 #include <fstream>
 #include <string>

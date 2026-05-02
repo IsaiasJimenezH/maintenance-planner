@@ -10,7 +10,7 @@
 
 class Incident {
 private:
-    std::string id;;
+    std::string id;
     std::string description;
     Severity severity;
     int appearanceDay;

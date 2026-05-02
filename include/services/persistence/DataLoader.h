@@ -4,7 +4,6 @@
 
 #ifndef PROYECTO01_DATALOADER_H
 #define PROYECTO01_DATALOADER_H
-#pragma once
 #include<stdexcept>
 #include <vector>
 #include <string>

@@ -4,7 +4,6 @@
 
 #ifndef PROYECTO01_ILOGGER_H
 #define PROYECTO01_ILOGGER_H
-#pragma once
 #include <string>
 #include <iostream>
 

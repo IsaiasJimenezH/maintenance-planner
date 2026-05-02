@@ -8,7 +8,7 @@
 
 
 enum class Severity {
-    LOW,
+      LOW,
       MEDIUM,
       HIGH,
       CRITICAL

@@ -4,7 +4,6 @@
 
 #ifndef PROYECTO01_FILELOGGER_H
 #define PROYECTO01_FILELOGGER_H
-#pragma once
 #include "ILogger.h"
 #include <fstream>
 #include <stdexcept>

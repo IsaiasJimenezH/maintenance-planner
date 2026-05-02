@@ -14,7 +14,6 @@
 #include "../domain/maintenance/MaintenanceStrategy.h"
 #include "../domain/maintenance/PreventiveMaintenance.h"
 #include "../domain/maintenance/CorrectiveMaintenance.h"
-#pragma once 
 
 class Equipment; 
 
