@@ -5,7 +5,8 @@
 #include "../../../include/domain/equipment/ComputerEquipment.h"
 
 #include <iostream>
-
+#include<sstream>
+using namespace std;
 ComputerEquipment::ComputerEquipment(const std::string &id, const std::string &name, double condition, double criticality,
                                      const std::string &osVersion): Equipment(id, name, condition, criticality), osVersion_(osVersion) {
 
@@ -60,4 +61,17 @@ void ComputerEquipment::deteriorate() {
 
 std::string ComputerEquipment::getOsVersion() const {
     return osVersion_;
+}
+
+std::string ComputerEquipment::getAllInfo() {
+    stringstream s;
+    s<<"ID: "<<this->id_<<endl;
+    s<<"Name: "<<this->name_<<endl;
+    s<<"Type: "<<this->getType()<<endl;
+    s<<"Condition: "<<condition<<endl;
+    s<<"Criticality: "<<criticality<<endl;
+    s<<"OS Version: "<<osVersion_<<endl;
+
+    return s.str();
+
 }

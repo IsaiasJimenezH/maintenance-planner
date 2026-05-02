@@ -6,3 +6,5 @@ The project uses binary search in `EquipmentSearcher` to find equipment by id.
 
 Precondition:
 The binary search only works correctly if the vector is previously sorted by id in ascending order.
+
+ 

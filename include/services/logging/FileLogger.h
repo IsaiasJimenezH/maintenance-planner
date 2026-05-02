@@ -11,14 +11,14 @@
 
 class FileLogger : public ILogger {
 private:
-    ofstream logFile;
+    std::ofstream logFile;
     std::string filename;
 public:
-    explicit FileLogger(const string& filename);
+    explicit FileLogger(const std::string& filename);
 
 
    
-    void log(const string& message) override; 
+    void log(const std::string& message) override;
     void show() override;
     std::string getFileName();
 

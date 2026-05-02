@@ -4,6 +4,8 @@
 
 #include "../../include/app/MaintenancePlannerSystem.h"
 
+#include "exceptions/InvalidFile.h"
+using namespace std;
 #include "domain/maintenance/MaintenanceScheduler.h"
 
 
@@ -15,10 +17,10 @@ void MaintenancePlannerSystem:: setEquipment(const std::vector<Equipment*>& eq) 
 }
 
 void MaintenancePlannerSystem::runSimulation() {
-    logger->log("Iniciando simulacion de 30 dias...");
+    logger->log("Starting simulation...");
 
 for (int dia=1; dia<=30; dia++) {
-    logger->log("---DIA "+std::to_string(dia)+"---");
+    logger->log("---DAY "+std::to_string(dia)+"---");
 //degradamos cada equipo
     for (Equipment* eq : equipmentList) {
         eq->deteriorate();
@@ -31,19 +33,28 @@ for (int dia=1; dia<=30; dia++) {
     for (Equipment* eq : equipmentList) {
         if (attended.size()<3) {
             attended.push_back(eq);
+
         }else {
             break;
         }
     }
+    sorter->sortByPriority(attended);
+
 //aplicar mantenimiento a los equipments
     MaintenanceScheduler ms;
     for (Equipment* eq : attended) {
         auto strategy= ms.chooseStrategy(*eq);
-        logger->log("Manteinance: " + eq->getId() +
-            "| estrategia: " + strategy->name() +
-            "| prioridad: " + std::to_string(eq->calculatePriority())
+        try {
+            logger->log("Manteinance: " + eq->getId() +
+            "| Strategy: " + strategy->name() +
+            "| Priority: " + std::to_string(eq->calculatePriority())
 
         );
+        }catch (InvalidFile &e) {
+            cerr<<"Error: "<<e.what()<<endl;
+
+        }
+
 
         // for (Equipment* eq : equipmentList) {
         //     if (eq->getInactiveTime() > 0) {
@@ -60,7 +71,9 @@ for (int dia=1; dia<=30; dia++) {
     int backlog= equipmentList.size() -attended.size(); // el backlog es la cantidad de equipments que quedan sin mantenimiento
     std::string riskLevel = calculateSimulationRisk();
     //llamar logger.....
-cout<<"DAYLY"<<endl;
+    cout<<endl;
+    cout<<"DAILY Report"<<endl;
+
     reportGen->generateDailyReport(dia, attended, backlog, riskLevel);
 
     logger->log("Backlog: " + std::to_string(backlog) +

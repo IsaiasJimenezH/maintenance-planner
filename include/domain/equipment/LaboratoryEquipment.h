@@ -25,6 +25,7 @@ public:
 
 [[nodiscard]] std::string getCalibrationDate() const;
     void calibrateSensor();
+    std::string getAllInfo() override;
 };
 
 

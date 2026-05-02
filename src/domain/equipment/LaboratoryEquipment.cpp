@@ -4,7 +4,8 @@
 
 #include <utility>
 #include <iostream>
-
+#include<sstream>
+using namespace std;
 #include "../../../include/domain/equipment/LaboratoryEquipment.h"
 
 
@@ -60,4 +61,17 @@ void LaboratoryEquipment:: calibrateSensor() {
             condition = 100.0;
         }
     }
+}
+
+std::string LaboratoryEquipment::getAllInfo() {
+    stringstream s;
+    s<<"ID: "<<this->id_<<endl;
+    s<<"Name: "<<this->name_<<endl;
+    s<<"Type: "<<this->getType()<<endl;
+    s<<"Condition: "<<condition<<endl;
+    s<<"Criticality: "<<criticality<<endl;
+    s<<"Calibration Date: "<<calibrationDate_<<endl;
+
+    return s.str();
+
 }

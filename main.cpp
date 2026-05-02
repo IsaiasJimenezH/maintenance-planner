@@ -15,8 +15,28 @@
 #include "services/persistence/ReportGenerator.h"
 #include "services/logging/FileLogger.h"
 #include "../include/app/MaintenancePlannerSystem.h"
+#include"exceptions/InvalidFile.h"
+#include <filesystem>
 
 int main() {
+    // try {
+    //     auto equipments = DataLoader::loadEquipmentsFromFile("data.txt");
+    //
+    //     std::cout << "Equipos cargados: " << equipments.size() << "\n";
+    //     for (auto& eq : equipments) {
+    //         std::cout << eq->getId() << " | " << eq->getName() << "\n";
+    //     }
+    //
+    // } catch (const InvalidFile& e) {
+    //     std::cerr << "Error de archivo: " << e.what() << "\n";
+    // } catch (const InvalidFormat& e) {
+    //     std::cerr << "Error de formato: " << e.what() << "\n";
+    // } catch (const std::exception& e) {
+    //     std::cerr << "Error inesperado: " << e.what() << "\n";
+    // }
+
+
+
     // --- Crear equipos ---
 
     ComputerEquipment pc1("EQ-001", "PC Laboratorio A", 8.0, 7.0, "Ubuntu 22.04");
@@ -48,6 +68,10 @@ int main() {
     Incident inc3("INC-003", "Slow system response", Severity::MEDIUM, 2);
     Incident inc4("INC-004", "Measurement instability", Severity::HIGH, 2);
 
+    cent1.addIncident(&inc1);
+    cent1.addIncident(&inc2);
+    cent1.addIncident(&inc3);
+    cent1.addIncident(&inc4);
     EquipmentSorter sorter;
     auto* logger = new FileLogger("simulation_log.txt");
     auto* reportGen = new ReportGenerator("simulation_report.txt");

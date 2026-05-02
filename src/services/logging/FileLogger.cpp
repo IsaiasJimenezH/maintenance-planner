@@ -35,7 +35,7 @@ if (!in.is_open()) {
 
     }
 }
-
+in.close();
 }
 
 std::string FileLogger::getFileName() {
