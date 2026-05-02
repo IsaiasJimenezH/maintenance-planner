@@ -19,12 +19,13 @@ void ReportGenerator:: generateDailyReport(int day, const std::vector<Equipment*
             file<<equipment->getId()<<" ("<<equipment->calculatePriority()<<")."<<std::endl;
         }
 
-
+        file<<std::endl;
         file << "Maintained Equipments:\n";
         for (auto* eq : attended) {//???
             file<<"ID: "<<eq->getId()<<std::endl;
 
         }
+        file<<std::endl;
         file<<"Maintained Equipment Details."<<std::endl;
         for (auto* eq : attended) {
             file<<eq->getAllInfo()<<std::endl;
