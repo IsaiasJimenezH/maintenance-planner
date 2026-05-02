@@ -1,0 +1,57 @@
+# Disenio de clases
+
+Equipment (abstracta)
+│  - conoce → Incident* (forward declaration)
+│  - vector<Incident*> incidents
+│
+├── ComputerEquipment    (hereda Equipment)
+│    - atributo propio: osVersion_
+│
+└── LaboratoryEquipment  (hereda Equipment)
+     - atributo propio: calibrationDate_
+
+Incident
+│  - usa → Severity (enum)
+│  - NO conoce Equipment (solo guarda equipmentId como string)
+│    ← dependencia mutua resuelta con forward declaration en Equipment.h
+
+MaintenanceStrategy (abstracta)
+│  - conoce → Equipment (por referencia en execute)
+│
+├── PreventiveMaintenance   (hereda MaintenanceStrategy)
+├── CorrectiveMaintenance   (hereda MaintenanceStrategy)
+└── EmergencyMaintenance    (hereda MaintenanceStrategy)
+
+MaintenanceScheduler
+│  - conoce → MaintenanceStrategy (retorna unique_ptr)
+│  - conoce → Equipment (para elegir estrategia)
+
+ILogger (abstracta)
+└── FileLogger (hereda ILogger)
+
+MaintenancePlannerSystem
+│  - tiene → vector<Equipment*>       (colección polimórfica)
+│  - tiene → ILogger*
+│  - tiene → ReportGenerator*
+│  - tiene → EquipmentSorter*
+│  - usa   → MaintenanceScheduler
+
+EquipmentSorter
+│  - conoce → Equipment (para ordenar por prioridad)
+│  - implementa QuickSort propio
+
+EquipmentSearcher
+│  - conoce → Equipment (búsqueda binaria por id)
+
+DataLoader
+│  - crea → Equipment* (ComputerEquipment / LaboratoryEquipment)
+│  - crea → Incident*
+│  - asigna Incident* → Equipment*
+
+ReportGenerator
+│  - conoce → Equipment* (para escribir reportes)
+
+Excepciones
+── InvalidFile         (hereda std::runtime_error)
+── InvalidFormat       (hereda std::runtime_error)
+── InconsistentOperation (hereda std::runtime_error)

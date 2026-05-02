@@ -24,6 +24,7 @@ public:
     void deteriorate() override;
 
     std::string getOsVersion()const;
+    std::string getAllInfo() override;
 
 
 

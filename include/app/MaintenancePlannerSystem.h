@@ -31,7 +31,7 @@ public:
     MaintenancePlannerSystem(EquipmentSorter* s, ILogger* log, ReportGenerator* rg);
     void setEquipment(const std::vector<Equipment*>& eq);
     void runSimulation();
-    string calculateSimulationRisk();
+    std::string calculateSimulationRisk();
 
 
 };

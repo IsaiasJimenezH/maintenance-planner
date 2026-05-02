@@ -27,7 +27,7 @@ public:
     virtual void specificCheck() = 0;
     virtual void deteriorate()=0;
     virtual void performMaintenance() = 0;
-
+virtual std::string getAllInfo()=0;
     [[nodiscard]] double calculatePriority() const;
     void increaseInactiveTime();
 
