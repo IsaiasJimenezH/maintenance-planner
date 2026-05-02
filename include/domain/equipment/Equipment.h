@@ -8,6 +8,7 @@
 #include <vector>
 
 class Incident;
+
 class Equipment {
 protected:
     std::string id_;
@@ -34,6 +35,9 @@ virtual std::string getAllInfo()=0;
     void resetInactiveTime();
     void addIncident(Incident* incident);
     // void resolverIncident(); resolver en carpeta de maintenance, un Equipment no se da mantenimiento solo
+
+    void resolveOneIncidentAfterMaintenance(); // No repara solo: solo refleja una incidencia resuelta tras mantenimiento
+    void resolveAllIncidentsAfterMaintenance(); // No repara solo: solo refleja incidencias resueltas tras mantenimiento
 
     // --- Getters ---
     [[nodiscard]] std::string getId() const;

@@ -9,7 +9,8 @@
 #include <string>
 
 
-class Equipment; 
+class Equipment;
+
 class ReportGenerator {
 private:
 	std::string reportFileName; 
@@ -17,7 +18,11 @@ public:
 
     ReportGenerator(const std::string& filename);
 
-    void generateDailyReport(int day, const std::vector<Equipment*>& attended, int backlog, const std::string& riskLevel);
+    void generateDailyReport(int day,
+							const std::vector<Equipment*>& attended,
+							const std::vector<Equipment*>& pending,
+							int backlog,
+							const std::string& riskLevel );
 };
 
 

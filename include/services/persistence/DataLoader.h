@@ -21,12 +21,24 @@
 class DataLoader {
 private:
     static Severity parseSeverity(const std::string& severity);
-
-    static std::unique_ptr<Equipment> createEquipment(const std::string& id,const std::string& name,double condition,double criticality,const std::string& type,std::stringstream& ss);
+    static Equipment* findEquipmentById(const std::vector<Equipment*>& equipments,
+                                        const std::string& id);
     public:
-    static std::vector<std::unique_ptr<Equipment>> loadEquipmentsFromFile(const std::string& filename);
-    static std::vector<Equipment*> loadIncidentsFromFile(std::string fileName);
-    void assignIncidentsToEquipment(std::vector<Equipment*>& equipment,std::vector<Incident*>& incidents);
+    static std::unique_ptr<Equipment> createEquipment(
+                    const std::string& id,
+                    const std::string& name,
+                    double condition,
+                    double criticality,
+                    const std::string& type,
+                    const std::string& extraField
+
+);
+    static std::vector<std::unique_ptr<Equipment>> loadEquipmentsFromFile(const std::string& fileName);
+
+static std::vector<std::unique_ptr<Incident>> loadIncidentsFromFile(
+        const std::string& fileName,
+        std::vector<Equipment*>& equipments
+    );
 
 };
 
