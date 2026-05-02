@@ -7,30 +7,33 @@
 
 
 #include <vector>
+#include <string>
 #include "../services/logging/ILogger.h"
 #include "../services/persistence/ReportGenerator.h"
 #include "../services/sorting/EquipmentSorter.h"
-#include <algorithm>
-#include "../domain/maintenance/MaintenanceStrategy.h"
-#include "../domain/maintenance/PreventiveMaintenance.h"
-#include "../domain/maintenance/CorrectiveMaintenance.h"
 
-class Equipment; 
+class Equipment;
+class Incident;
 
 class MaintenancePlannerSystem {
 private: 
     std::vector<Equipment*> equipmentList;
+    std::vector<Incident*> incidentList;
+
     ILogger* logger;
     ReportGenerator* reportGen;
+    EquipmentSorter* sorter;
     int currentDay;
 
-    EquipmentSorter* sorter; 
+    void activateIncidentsForDay(int day);
+    bool isAttended(Equipment* equipment, const std::vector<Equipment*>& attended) const;
 
 public:
     MaintenancePlannerSystem(EquipmentSorter* s, ILogger* log, ReportGenerator* rg);
     void setEquipment(const std::vector<Equipment*>& eq);
+    void setIncidents(const std::vector<Incident*>& incidents);
     void runSimulation();
-    std::string calculateSimulationRisk();
+    std::string calculateSimulationRisk() const;
 
 
 };

@@ -18,7 +18,6 @@ void LaboratoryEquipment::performMaintenance() {
     if (condition > 100.0) {
         condition = 100.0;
     }
-    resetInactiveTime();
 }
 
 std::string LaboratoryEquipment::getType() const {

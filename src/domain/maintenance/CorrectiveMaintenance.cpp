@@ -8,10 +8,10 @@
 
 
 
-void CorrectiveMaintenance::execute(Equipment& equipment) {//PREGUNTAR
+void CorrectiveMaintenance::execute(Equipment& equipment) {
     equipment.performMaintenance();
     equipment.specificCheck();
-    equipment.performMaintenance();
+    equipment.resolveOneIncidentAfterMaintenance();
 
     // Safe downcasting with dynamic_cast
     if (auto* lab = dynamic_cast<LaboratoryEquipment*>(&equipment)) {

@@ -6,7 +6,7 @@
 
 void EmergencyMaintenance::execute(Equipment &equipment) {
     equipment.performMaintenance();
-    equipment.performMaintenance();
+    equipment.resolveAllIncidentsAfterMaintenance();
     equipment.specificCheck();
 }
 

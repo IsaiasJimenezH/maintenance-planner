@@ -17,8 +17,6 @@ void ComputerEquipment::performMaintenance() {
     if (condition > 100.0) {
         condition = 100.0;
     }
-
-    resetInactiveTime();
 }
 
 std::string ComputerEquipment::getType() const {
