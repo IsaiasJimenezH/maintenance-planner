@@ -318,15 +318,13 @@ int main() {
         std::ofstream("simulation_log.txt", std::ios::trunc).close();
         std::ofstream("simulation_report.txt", std::ios::trunc).close();
 
-        auto equipmentsOwned = DataLoader::loadEquipmentsFromFile("equipments.txt");
-
+        auto equipmentsOwned = DataLoader::loadEquipmentsFromFile("../data/equipments.txt");
         std::vector<Equipment*> equipmentPtrs;
         for (auto& equipment : equipmentsOwned) {
             equipmentPtrs.push_back(equipment.get());
         }
 
-        auto incidentsOwned = DataLoader::loadIncidentsFromFile("incidents.txt", equipmentPtrs);
-
+        auto incidentsOwned = DataLoader::loadIncidentsFromFile("../data/incidents.txt", equipmentPtrs);
         std::vector<Incident*> incidentPtrs;
         for (auto& incident : incidentsOwned) {
             incidentPtrs.push_back(incident.get());

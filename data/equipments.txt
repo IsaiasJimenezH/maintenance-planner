@@ -1,0 +1,100 @@
+EQ-001;PC Laboratorio A;42.5;8.2;Computer Equipment;Ubuntu 22.04
+EQ-002;Estacion de trabajo A;50.0;5.4;Computer Equipment;Windows 11
+EQ-003;Servidor A;56.0;10.6;Computer Equipment;Fedora 39
+EQ-004;Laptop docente A;63.5;7.0;Computer Equipment;Debian 12
+EQ-005;PC analisis A;71.0;4.2;Computer Equipment;Windows 10
+EQ-006;Nodo computo A;77.0;9.4;Computer Equipment;Ubuntu 20.04
+EQ-007;PC investigacion A;84.5;6.6;Computer Equipment;macOS Ventura
+EQ-008;Terminal A;41.0;3.0;Computer Equipment;Rocky Linux 9
+EQ-009;Workstation A;47.0;8.2;Computer Equipment;Linux Mint 21
+EQ-010;Servidor respaldo A;54.5;5.4;Computer Equipment;OpenSUSE Leap
+EQ-011;PC Laboratorio B;62.0;10.6;Computer Equipment;Ubuntu 22.04
+EQ-012;Estacion de trabajo B;68.0;7.0;Computer Equipment;Windows 11
+EQ-013;Servidor B;75.5;4.2;Computer Equipment;Fedora 39
+EQ-014;Laptop docente B;83.0;9.4;Computer Equipment;Debian 12
+EQ-015;PC analisis B;38.0;6.6;Computer Equipment;Windows 10
+EQ-016;Nodo computo B;45.5;3.0;Computer Equipment;Ubuntu 20.04
+EQ-017;PC investigacion B;53.0;8.2;Computer Equipment;macOS Ventura
+EQ-018;Terminal B;59.0;5.4;Computer Equipment;Rocky Linux 9
+EQ-019;Workstation B;66.5;10.6;Computer Equipment;Linux Mint 21
+EQ-020;Servidor respaldo B;74.0;7.0;Computer Equipment;OpenSUSE Leap
+EQ-021;PC Laboratorio C;80.0;4.2;Computer Equipment;Ubuntu 22.04
+EQ-022;Estacion de trabajo C;36.5;9.4;Computer Equipment;Windows 11
+EQ-023;Servidor C;44.0;6.6;Computer Equipment;Fedora 39
+EQ-024;Laptop docente C;50.0;3.0;Computer Equipment;Debian 12
+EQ-025;PC analisis C;57.5;8.2;Computer Equipment;Windows 10
+EQ-026;Nodo computo C;65.0;5.4;Computer Equipment;Ubuntu 20.04
+EQ-027;PC investigacion C;71.0;10.6;Computer Equipment;macOS Ventura
+EQ-028;Terminal C;78.5;7.0;Computer Equipment;Rocky Linux 9
+EQ-029;Workstation C;86.0;4.2;Computer Equipment;Linux Mint 21
+EQ-030;Servidor respaldo C;41.0;9.4;Computer Equipment;OpenSUSE Leap
+EQ-031;PC Laboratorio D;48.5;6.6;Computer Equipment;Ubuntu 22.04
+EQ-032;Estacion de trabajo D;56.0;3.0;Computer Equipment;Windows 11
+EQ-033;Servidor D;62.0;8.2;Computer Equipment;Fedora 39
+EQ-034;Laptop docente D;69.5;5.4;Computer Equipment;Debian 12
+EQ-035;PC analisis D;77.0;10.6;Computer Equipment;Windows 10
+EQ-036;Nodo computo D;83.0;7.0;Computer Equipment;Ubuntu 20.04
+EQ-037;PC investigacion D;39.5;4.2;Computer Equipment;macOS Ventura
+EQ-038;Terminal D;47.0;9.4;Computer Equipment;Rocky Linux 9
+EQ-039;Workstation D;53.0;6.6;Computer Equipment;Linux Mint 21
+EQ-040;Servidor respaldo D;60.5;3.0;Computer Equipment;OpenSUSE Leap
+EQ-041;PC Laboratorio E;68.0;8.2;Computer Equipment;Ubuntu 22.04
+EQ-042;Estacion de trabajo E;74.0;5.4;Computer Equipment;Windows 11
+EQ-043;Servidor E;81.5;10.6;Computer Equipment;Fedora 39
+EQ-044;Laptop docente E;38.0;7.0;Computer Equipment;Debian 12
+EQ-045;PC analisis E;44.0;4.2;Computer Equipment;Windows 10
+EQ-046;Nodo computo E;51.5;9.4;Computer Equipment;Ubuntu 20.04
+EQ-047;PC investigacion E;59.0;6.6;Computer Equipment;macOS Ventura
+EQ-048;Terminal E;65.0;3.0;Computer Equipment;Rocky Linux 9
+EQ-049;Workstation E;72.5;8.2;Computer Equipment;Linux Mint 21
+EQ-050;Servidor respaldo E;80.0;5.4;Computer Equipment;OpenSUSE Leap
+EQ-051;Sensor de temperatura A;39.5;8.2;Laboratory Equipment;2024-07-12
+EQ-052;Sensor de presion A;48.0;5.4;Laboratory Equipment;2024-07-23
+EQ-053;Balanza analitica A;57.5;9.6;Laboratory Equipment;2024-08-03
+EQ-054;Microscopio optico A;66.0;6.8;Laboratory Equipment;2024-08-14
+EQ-055;Microscopio electronico A;75.5;10.0;Laboratory Equipment;2024-08-25
+EQ-056;Centrifuga A;84.0;7.2;Laboratory Equipment;2024-09-05
+EQ-057;Horno de secado A;37.5;4.4;Laboratory Equipment;2024-09-16
+EQ-058;Sensor de humedad A;46.0;8.6;Laboratory Equipment;2024-09-27
+EQ-059;Espectrofotometro A;55.5;5.8;Laboratory Equipment;2024-10-08
+EQ-060;Agitador magnetico A;64.0;9.0;Laboratory Equipment;2024-10-19
+EQ-061;Sensor de temperatura B;73.5;6.2;Laboratory Equipment;2024-10-30
+EQ-062;Sensor de presion B;82.0;10.4;Laboratory Equipment;2024-11-10
+EQ-063;Balanza analitica B;35.5;7.6;Laboratory Equipment;2024-11-21
+EQ-064;Microscopio optico B;44.0;4.8;Laboratory Equipment;2024-12-02
+EQ-065;Microscopio electronico B;53.5;8.0;Laboratory Equipment;2024-12-13
+EQ-066;Centrifuga B;62.0;5.2;Laboratory Equipment;2024-12-24
+EQ-067;Horno de secado B;71.5;9.4;Laboratory Equipment;2025-01-04
+EQ-068;Sensor de humedad B;80.0;6.6;Laboratory Equipment;2025-01-15
+EQ-069;Espectrofotometro B;33.5;10.8;Laboratory Equipment;2025-01-26
+EQ-070;Agitador magnetico B;42.0;7.0;Laboratory Equipment;2025-02-06
+EQ-071;Sensor de temperatura C;51.5;4.2;Laboratory Equipment;2025-02-17
+EQ-072;Sensor de presion C;60.0;8.4;Laboratory Equipment;2025-02-28
+EQ-073;Balanza analitica C;69.5;5.6;Laboratory Equipment;2025-03-11
+EQ-074;Microscopio optico C;78.0;9.8;Laboratory Equipment;2025-03-22
+EQ-075;Microscopio electronico C;31.5;6.0;Laboratory Equipment;2025-04-02
+EQ-076;Centrifuga C;40.0;10.2;Laboratory Equipment;2025-04-13
+EQ-077;Horno de secado C;49.5;7.4;Laboratory Equipment;2025-04-24
+EQ-078;Sensor de humedad C;58.0;4.6;Laboratory Equipment;2025-05-05
+EQ-079;Espectrofotometro C;67.5;8.8;Laboratory Equipment;2025-05-16
+EQ-080;Agitador magnetico C;76.0;5.0;Laboratory Equipment;2025-05-27
+EQ-081;Sensor de temperatura D;85.5;9.2;Laboratory Equipment;2025-06-07
+EQ-082;Sensor de presion D;38.0;6.4;Laboratory Equipment;2025-06-18
+EQ-083;Balanza analitica D;47.5;10.6;Laboratory Equipment;2025-06-29
+EQ-084;Microscopio optico D;56.0;7.8;Laboratory Equipment;2025-07-10
+EQ-085;Microscopio electronico D;65.5;4.0;Laboratory Equipment;2025-07-21
+EQ-086;Centrifuga D;74.0;8.2;Laboratory Equipment;2025-08-01
+EQ-087;Horno de secado D;83.5;5.4;Laboratory Equipment;2025-08-12
+EQ-088;Sensor de humedad D;36.0;9.6;Laboratory Equipment;2025-08-23
+EQ-089;Espectrofotometro D;45.5;6.8;Laboratory Equipment;2025-09-03
+EQ-090;Agitador magnetico D;54.0;10.0;Laboratory Equipment;2025-09-14
+EQ-091;Sensor de temperatura E;63.5;7.2;Laboratory Equipment;2025-09-25
+EQ-092;Sensor de presion E;72.0;4.4;Laboratory Equipment;2025-10-06
+EQ-093;Balanza analitica E;81.5;8.6;Laboratory Equipment;2025-10-17
+EQ-094;Microscopio optico E;34.0;5.8;Laboratory Equipment;2025-10-28
+EQ-095;Microscopio electronico E;43.5;9.0;Laboratory Equipment;2025-11-08
+EQ-096;Centrifuga E;52.0;6.2;Laboratory Equipment;2025-11-19
+EQ-097;Horno de secado E;61.5;10.4;Laboratory Equipment;2025-11-30
+EQ-098;Sensor de humedad E;70.0;7.6;Laboratory Equipment;2025-12-11
+EQ-099;Espectrofotometro E;79.5;4.8;Laboratory Equipment;2025-12-22
+EQ-100;Agitador magnetico E;32.0;8.0;Laboratory Equipment;2026-01-02

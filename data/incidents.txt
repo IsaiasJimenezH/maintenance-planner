@@ -1,0 +1,300 @@
+INC-001;EQ-001;Disk failure;LOW;4
+INC-002;EQ-002;Slow boot;LOW;7
+INC-003;EQ-003;Network outage;LOW;10
+INC-004;EQ-004;Power instability;LOW;13
+INC-005;EQ-005;Overheating detected;LOW;16
+INC-006;EQ-006;Calibration drift;LOW;19
+INC-007;EQ-007;Sensor miscalibrated;LOW;22
+INC-008;EQ-008;Unexpected reboot;LOW;25
+INC-009;EQ-009;Measurement noise;LOW;28
+INC-010;EQ-010;Communication timeout;LOW;1
+INC-011;EQ-011;Voltage instability;LOW;4
+INC-012;EQ-012;Sample tray jam;LOW;7
+INC-013;EQ-013;Fan malfunction;LOW;10
+INC-014;EQ-014;Memory error;LOW;13
+INC-015;EQ-015;Optical alignment issue;LOW;16
+INC-016;EQ-016;Disk failure;LOW;19
+INC-017;EQ-017;Slow boot;LOW;22
+INC-018;EQ-018;Network outage;LOW;25
+INC-019;EQ-019;Power instability;LOW;28
+INC-020;EQ-020;Overheating detected;LOW;1
+INC-021;EQ-021;Calibration drift;LOW;4
+INC-022;EQ-022;Sensor miscalibrated;LOW;7
+INC-023;EQ-023;Unexpected reboot;LOW;10
+INC-024;EQ-024;Measurement noise;LOW;13
+INC-025;EQ-025;Communication timeout;LOW;16
+INC-026;EQ-026;Voltage instability;LOW;19
+INC-027;EQ-027;Sample tray jam;LOW;22
+INC-028;EQ-028;Fan malfunction;LOW;25
+INC-029;EQ-029;Memory error;LOW;28
+INC-030;EQ-030;Optical alignment issue;LOW;1
+INC-031;EQ-031;Disk failure;LOW;4
+INC-032;EQ-032;Slow boot;LOW;7
+INC-033;EQ-033;Network outage;LOW;10
+INC-034;EQ-034;Power instability;LOW;13
+INC-035;EQ-035;Overheating detected;LOW;16
+INC-036;EQ-036;Calibration drift;LOW;19
+INC-037;EQ-037;Sensor miscalibrated;LOW;22
+INC-038;EQ-038;Unexpected reboot;LOW;25
+INC-039;EQ-039;Measurement noise;LOW;28
+INC-040;EQ-040;Communication timeout;LOW;1
+INC-041;EQ-041;Voltage instability;LOW;4
+INC-042;EQ-042;Sample tray jam;LOW;7
+INC-043;EQ-043;Fan malfunction;LOW;10
+INC-044;EQ-044;Memory error;LOW;13
+INC-045;EQ-045;Optical alignment issue;LOW;16
+INC-046;EQ-046;Disk failure;LOW;19
+INC-047;EQ-047;Slow boot;LOW;22
+INC-048;EQ-048;Network outage;LOW;25
+INC-049;EQ-049;Power instability;LOW;28
+INC-050;EQ-050;Overheating detected;LOW;1
+INC-051;EQ-051;Calibration drift;LOW;4
+INC-052;EQ-052;Sensor miscalibrated;LOW;7
+INC-053;EQ-053;Unexpected reboot;LOW;10
+INC-054;EQ-054;Measurement noise;LOW;13
+INC-055;EQ-055;Communication timeout;LOW;16
+INC-056;EQ-056;Voltage instability;LOW;19
+INC-057;EQ-057;Sample tray jam;LOW;22
+INC-058;EQ-058;Fan malfunction;LOW;25
+INC-059;EQ-059;Memory error;LOW;28
+INC-060;EQ-060;Optical alignment issue;LOW;1
+INC-061;EQ-061;Disk failure;LOW;4
+INC-062;EQ-062;Slow boot;LOW;7
+INC-063;EQ-063;Network outage;LOW;10
+INC-064;EQ-064;Power instability;LOW;13
+INC-065;EQ-065;Overheating detected;LOW;16
+INC-066;EQ-066;Calibration drift;LOW;19
+INC-067;EQ-067;Sensor miscalibrated;LOW;22
+INC-068;EQ-068;Unexpected reboot;LOW;25
+INC-069;EQ-069;Measurement noise;LOW;28
+INC-070;EQ-070;Communication timeout;LOW;1
+INC-071;EQ-071;Voltage instability;LOW;4
+INC-072;EQ-072;Sample tray jam;LOW;7
+INC-073;EQ-073;Fan malfunction;LOW;10
+INC-074;EQ-074;Memory error;LOW;13
+INC-075;EQ-075;Optical alignment issue;LOW;16
+INC-076;EQ-076;Disk failure;LOW;19
+INC-077;EQ-077;Slow boot;LOW;22
+INC-078;EQ-078;Network outage;LOW;25
+INC-079;EQ-079;Power instability;LOW;28
+INC-080;EQ-080;Overheating detected;LOW;1
+INC-081;EQ-081;Calibration drift;LOW;4
+INC-082;EQ-082;Sensor miscalibrated;LOW;7
+INC-083;EQ-083;Unexpected reboot;LOW;10
+INC-084;EQ-084;Measurement noise;LOW;13
+INC-085;EQ-085;Communication timeout;LOW;16
+INC-086;EQ-086;Voltage instability;LOW;19
+INC-087;EQ-087;Sample tray jam;LOW;22
+INC-088;EQ-088;Fan malfunction;LOW;25
+INC-089;EQ-089;Memory error;LOW;28
+INC-090;EQ-090;Optical alignment issue;LOW;1
+INC-091;EQ-091;Disk failure;LOW;4
+INC-092;EQ-092;Slow boot;LOW;7
+INC-093;EQ-093;Network outage;LOW;10
+INC-094;EQ-094;Power instability;LOW;13
+INC-095;EQ-095;Overheating detected;LOW;16
+INC-096;EQ-096;Calibration drift;LOW;19
+INC-097;EQ-097;Sensor miscalibrated;LOW;22
+INC-098;EQ-098;Unexpected reboot;LOW;25
+INC-099;EQ-099;Measurement noise;LOW;28
+INC-100;EQ-100;Communication timeout;LOW;1
+INC-101;EQ-001;Voltage instability;LOW;24
+INC-102;EQ-002;Sample tray jam;LOW;27
+INC-103;EQ-003;Fan malfunction;LOW;30
+INC-104;EQ-004;Memory error;LOW;3
+INC-105;EQ-005;Optical alignment issue;LOW;6
+INC-106;EQ-006;Disk failure;LOW;9
+INC-107;EQ-007;Slow boot;LOW;12
+INC-108;EQ-008;Network outage;LOW;15
+INC-109;EQ-009;Power instability;LOW;18
+INC-110;EQ-010;Overheating detected;LOW;21
+INC-111;EQ-011;Calibration drift;LOW;24
+INC-112;EQ-012;Sensor miscalibrated;LOW;27
+INC-113;EQ-013;Unexpected reboot;LOW;30
+INC-114;EQ-014;Measurement noise;LOW;3
+INC-115;EQ-015;Communication timeout;LOW;6
+INC-116;EQ-016;Voltage instability;LOW;9
+INC-117;EQ-017;Sample tray jam;LOW;12
+INC-118;EQ-018;Fan malfunction;LOW;15
+INC-119;EQ-019;Memory error;LOW;18
+INC-120;EQ-020;Optical alignment issue;LOW;21
+INC-121;EQ-021;Disk failure;LOW;24
+INC-122;EQ-022;Slow boot;LOW;27
+INC-123;EQ-023;Network outage;LOW;30
+INC-124;EQ-024;Power instability;LOW;3
+INC-125;EQ-025;Overheating detected;LOW;6
+INC-126;EQ-026;Calibration drift;LOW;9
+INC-127;EQ-027;Sensor miscalibrated;LOW;12
+INC-128;EQ-028;Unexpected reboot;LOW;15
+INC-129;EQ-029;Measurement noise;LOW;18
+INC-130;EQ-030;Communication timeout;LOW;21
+INC-131;EQ-031;Voltage instability;LOW;24
+INC-132;EQ-032;Sample tray jam;LOW;27
+INC-133;EQ-033;Fan malfunction;LOW;30
+INC-134;EQ-034;Memory error;LOW;3
+INC-135;EQ-035;Optical alignment issue;LOW;6
+INC-136;EQ-036;Disk failure;LOW;9
+INC-137;EQ-037;Slow boot;LOW;12
+INC-138;EQ-038;Network outage;LOW;15
+INC-139;EQ-039;Power instability;LOW;18
+INC-140;EQ-040;Overheating detected;LOW;21
+INC-141;EQ-041;Calibration drift;LOW;24
+INC-142;EQ-042;Sensor miscalibrated;LOW;27
+INC-143;EQ-043;Unexpected reboot;LOW;30
+INC-144;EQ-044;Measurement noise;LOW;3
+INC-145;EQ-045;Communication timeout;LOW;6
+INC-146;EQ-046;Voltage instability;LOW;9
+INC-147;EQ-047;Sample tray jam;LOW;12
+INC-148;EQ-048;Fan malfunction;LOW;15
+INC-149;EQ-049;Memory error;LOW;18
+INC-150;EQ-050;Optical alignment issue;LOW;21
+INC-151;EQ-051;Disk failure;LOW;24
+INC-152;EQ-052;Slow boot;LOW;27
+INC-153;EQ-053;Network outage;LOW;30
+INC-154;EQ-054;Power instability;LOW;3
+INC-155;EQ-055;Overheating detected;LOW;6
+INC-156;EQ-056;Calibration drift;LOW;9
+INC-157;EQ-057;Sensor miscalibrated;LOW;12
+INC-158;EQ-058;Unexpected reboot;LOW;15
+INC-159;EQ-059;Measurement noise;LOW;18
+INC-160;EQ-060;Communication timeout;LOW;21
+INC-161;EQ-061;Voltage instability;LOW;24
+INC-162;EQ-062;Sample tray jam;LOW;27
+INC-163;EQ-063;Fan malfunction;LOW;30
+INC-164;EQ-064;Memory error;LOW;3
+INC-165;EQ-065;Optical alignment issue;LOW;6
+INC-166;EQ-066;Disk failure;LOW;9
+INC-167;EQ-067;Slow boot;LOW;12
+INC-168;EQ-068;Network outage;LOW;15
+INC-169;EQ-069;Power instability;LOW;18
+INC-170;EQ-070;Overheating detected;LOW;21
+INC-171;EQ-071;Calibration drift;LOW;24
+INC-172;EQ-072;Sensor miscalibrated;LOW;27
+INC-173;EQ-073;Unexpected reboot;LOW;30
+INC-174;EQ-074;Measurement noise;LOW;3
+INC-175;EQ-075;Communication timeout;LOW;6
+INC-176;EQ-076;Voltage instability;LOW;9
+INC-177;EQ-077;Sample tray jam;LOW;12
+INC-178;EQ-078;Fan malfunction;LOW;15
+INC-179;EQ-079;Memory error;LOW;18
+INC-180;EQ-080;Optical alignment issue;LOW;21
+INC-181;EQ-081;Disk failure;LOW;24
+INC-182;EQ-082;Slow boot;LOW;27
+INC-183;EQ-083;Network outage;LOW;30
+INC-184;EQ-084;Power instability;LOW;3
+INC-185;EQ-085;Overheating detected;LOW;6
+INC-186;EQ-086;Calibration drift;LOW;9
+INC-187;EQ-087;Sensor miscalibrated;LOW;12
+INC-188;EQ-088;Unexpected reboot;LOW;15
+INC-189;EQ-089;Measurement noise;LOW;18
+INC-190;EQ-090;Communication timeout;LOW;21
+INC-191;EQ-091;Voltage instability;LOW;24
+INC-192;EQ-092;Sample tray jam;LOW;27
+INC-193;EQ-093;Fan malfunction;LOW;30
+INC-194;EQ-094;Memory error;LOW;3
+INC-195;EQ-095;Optical alignment issue;LOW;6
+INC-196;EQ-096;Disk failure;LOW;9
+INC-197;EQ-097;Slow boot;LOW;12
+INC-198;EQ-098;Network outage;LOW;15
+INC-199;EQ-099;Power instability;LOW;18
+INC-200;EQ-100;Overheating detected;LOW;21
+INC-201;EQ-001;Calibration drift;LOW;14
+INC-202;EQ-002;Sensor miscalibrated;LOW;17
+INC-203;EQ-003;Unexpected reboot;LOW;20
+INC-204;EQ-004;Measurement noise;LOW;23
+INC-205;EQ-005;Communication timeout;LOW;26
+INC-206;EQ-006;Voltage instability;LOW;29
+INC-207;EQ-007;Sample tray jam;LOW;2
+INC-208;EQ-008;Fan malfunction;LOW;5
+INC-209;EQ-009;Memory error;LOW;8
+INC-210;EQ-010;Optical alignment issue;LOW;11
+INC-211;EQ-011;Disk failure;LOW;14
+INC-212;EQ-012;Slow boot;LOW;17
+INC-213;EQ-013;Network outage;LOW;20
+INC-214;EQ-014;Power instability;LOW;23
+INC-215;EQ-015;Overheating detected;LOW;26
+INC-216;EQ-016;Calibration drift;LOW;29
+INC-217;EQ-017;Sensor miscalibrated;LOW;2
+INC-218;EQ-018;Unexpected reboot;LOW;5
+INC-219;EQ-019;Measurement noise;LOW;8
+INC-220;EQ-020;Communication timeout;LOW;11
+INC-221;EQ-021;Voltage instability;LOW;14
+INC-222;EQ-022;Sample tray jam;LOW;17
+INC-223;EQ-023;Fan malfunction;LOW;20
+INC-224;EQ-024;Memory error;LOW;23
+INC-225;EQ-025;Optical alignment issue;LOW;26
+INC-226;EQ-026;Disk failure;LOW;29
+INC-227;EQ-027;Slow boot;LOW;2
+INC-228;EQ-028;Network outage;LOW;5
+INC-229;EQ-029;Power instability;LOW;8
+INC-230;EQ-030;Overheating detected;LOW;11
+INC-231;EQ-031;Calibration drift;LOW;14
+INC-232;EQ-032;Sensor miscalibrated;LOW;17
+INC-233;EQ-033;Unexpected reboot;LOW;20
+INC-234;EQ-034;Measurement noise;LOW;23
+INC-235;EQ-035;Communication timeout;LOW;26
+INC-236;EQ-036;Voltage instability;LOW;29
+INC-237;EQ-037;Sample tray jam;LOW;2
+INC-238;EQ-038;Fan malfunction;LOW;5
+INC-239;EQ-039;Memory error;LOW;8
+INC-240;EQ-040;Optical alignment issue;LOW;11
+INC-241;EQ-041;Disk failure;LOW;14
+INC-242;EQ-042;Slow boot;LOW;17
+INC-243;EQ-043;Network outage;LOW;20
+INC-244;EQ-044;Power instability;LOW;23
+INC-245;EQ-045;Overheating detected;LOW;26
+INC-246;EQ-046;Calibration drift;LOW;29
+INC-247;EQ-047;Sensor miscalibrated;LOW;2
+INC-248;EQ-048;Unexpected reboot;LOW;5
+INC-249;EQ-049;Measurement noise;LOW;8
+INC-250;EQ-050;Communication timeout;LOW;11
+INC-251;EQ-051;Voltage instability;LOW;14
+INC-252;EQ-052;Sample tray jam;LOW;17
+INC-253;EQ-053;Fan malfunction;LOW;20
+INC-254;EQ-054;Memory error;LOW;23
+INC-255;EQ-055;Optical alignment issue;LOW;26
+INC-256;EQ-056;Disk failure;LOW;29
+INC-257;EQ-057;Slow boot;LOW;2
+INC-258;EQ-058;Network outage;LOW;5
+INC-259;EQ-059;Power instability;LOW;8
+INC-260;EQ-060;Overheating detected;LOW;11
+INC-261;EQ-061;Calibration drift;LOW;14
+INC-262;EQ-062;Sensor miscalibrated;LOW;17
+INC-263;EQ-063;Unexpected reboot;LOW;20
+INC-264;EQ-064;Measurement noise;LOW;23
+INC-265;EQ-065;Communication timeout;LOW;26
+INC-266;EQ-066;Voltage instability;LOW;29
+INC-267;EQ-067;Sample tray jam;LOW;2
+INC-268;EQ-068;Fan malfunction;LOW;5
+INC-269;EQ-069;Memory error;LOW;8
+INC-270;EQ-070;Optical alignment issue;LOW;11
+INC-271;EQ-071;Disk failure;LOW;14
+INC-272;EQ-072;Slow boot;LOW;17
+INC-273;EQ-073;Network outage;LOW;20
+INC-274;EQ-074;Power instability;LOW;23
+INC-275;EQ-075;Overheating detected;LOW;26
+INC-276;EQ-076;Calibration drift;LOW;29
+INC-277;EQ-077;Sensor miscalibrated;LOW;2
+INC-278;EQ-078;Unexpected reboot;LOW;5
+INC-279;EQ-079;Measurement noise;LOW;8
+INC-280;EQ-080;Communication timeout;LOW;11
+INC-281;EQ-081;Voltage instability;LOW;14
+INC-282;EQ-082;Sample tray jam;LOW;17
+INC-283;EQ-083;Fan malfunction;LOW;20
+INC-284;EQ-084;Memory error;LOW;23
+INC-285;EQ-085;Optical alignment issue;LOW;26
+INC-286;EQ-086;Disk failure;LOW;29
+INC-287;EQ-087;Slow boot;LOW;2
+INC-288;EQ-088;Network outage;LOW;5
+INC-289;EQ-089;Power instability;LOW;8
+INC-290;EQ-090;Overheating detected;LOW;11
+INC-291;EQ-091;Calibration drift;LOW;14
+INC-292;EQ-092;Sensor miscalibrated;LOW;17
+INC-293;EQ-093;Unexpected reboot;LOW;20
+INC-294;EQ-094;Measurement noise;LOW;23
+INC-295;EQ-095;Communication timeout;LOW;26
+INC-296;EQ-096;Voltage instability;LOW;29
+INC-297;EQ-097;Sample tray jam;LOW;2
+INC-298;EQ-098;Fan malfunction;LOW;5
+INC-299;EQ-099;Memory error;LOW;8
+INC-300;EQ-100;Optical alignment issue;LOW;11
