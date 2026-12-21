@@ -1,7 +1,40 @@
-## Proyecto01
-Integrantes: (Isaias Jimenez Herrera) (Isaac Hernandez Vargas) (Daniel Sequeira Vindas)
+# Planificador de mantenimiento de equipos
 
-# E2 - Documento técnico
+Simulador académico en C++20 para organizar el mantenimiento de equipos de cómputo y laboratorio. Modela incidencias, asigna prioridades, aplica estrategias de mantenimiento y genera resultados de una simulación de 30 días.
+
+**Tecnologías:** C++20, CMake, programación orientada a objetos, archivos de texto, QuickSort y búsqueda binaria.
+
+## Funcionalidades
+
+- Carga de equipos e incidencias desde archivos.
+- Priorización y planificación de mantenimiento preventivo, correctivo y de emergencia.
+- Simulación de 30 días, generación de reportes y registro de eventos.
+- Búsqueda de equipos por identificador.
+
+## Ejecución
+
+Requiere un compilador compatible con C++20 y CMake 3.28 o posterior. Desde la raíz del repositorio:
+
+```bash
+cmake -S . -B build
+cmake --build build
+cd build
+./Proyecto01
+```
+
+En Windows se debe ejecutar el programa desde la carpeta de construcción que contiene el ejecutable, conservando la ruta relativa a `data/`. Los archivos `simulation_log.txt` y `simulation_report.txt` se generan en el directorio de ejecución.
+
+## Equipo
+
+- Isaias Jimenez Herrera
+- Isaac Hernandez Vargas
+- Daniel Sequeira Vindas
+
+Proyecto académico del curso EIF-204, Universidad Nacional.
+
+---
+
+## Documento técnico
 
 ## 1. Introducción
 
