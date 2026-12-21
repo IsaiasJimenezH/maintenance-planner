@@ -1,5 +1,7 @@
 # Planificador de mantenimiento de equipos
 
+Versión de portafolio de un proyecto académico en equipo.
+
 Simulador académico en C++20 para organizar el mantenimiento de equipos de cómputo y laboratorio. Modela incidencias, asigna prioridades, aplica estrategias de mantenimiento y genera resultados de una simulación de 30 días.
 
 **Tecnologías:** C++20, CMake, programación orientada a objetos, archivos de texto, QuickSort y búsqueda binaria.
